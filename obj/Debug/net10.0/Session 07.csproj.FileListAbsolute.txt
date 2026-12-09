@@ -1,0 +1,16 @@
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.exe
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.deps.json
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.runtimeconfig.json
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.runtimeconfig.dev.json
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.dll
+C:\Users\Click\source\repos\Assignments\Session 07\bin\Debug\net10.0\Session 07.pdb
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.AssemblyInfoInputs.cache
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.AssemblyInfo.cs
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.csproj.CoreCompileInputs.cache
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.dll
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\refint\Session 07.dll
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.pdb
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.genruntimeconfig.cache
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\ref\Session 07.dll
+C:\Users\Click\source\repos\Assignments\Session 07\obj\Debug\net10.0\Session 07.csproj.Up2Date
